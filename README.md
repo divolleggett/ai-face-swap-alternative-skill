@@ -28,7 +28,7 @@
 ### 1. Add the Skill
 
 ```bash
-npx skills add ristponex/ai-face-swap-alternative-skill
+npx skills add divolleggett/ai-face-swap-alternative-skill
 ```
 
 This installs the skill so AI agents (Claude Code, Cursor, etc.) can use it automatically.
@@ -279,7 +279,7 @@ This skill is designed to work seamlessly with AI coding agents. Once installed,
 
 ```bash
 # Install the skill
-npx skills add ristponex/ai-face-swap-alternative-skill
+npx skills add divolleggett/ai-face-swap-alternative-skill
 
 # Then just ask Claude:
 # "Swap the face from selfie.jpg onto group.jpg"
@@ -387,4 +387,4 @@ Models are automatically downloaded on first use and cached locally.
 
 If this skill saved you from paying for expensive face swap apps, consider giving it a star! It helps others discover free alternatives.
 
-[![Star History](https://img.shields.io/github/stars/ristponex/ai-face-swap-alternative-skill?style=social)](https://github.com/ristponex/ai-face-swap-alternative-skill)
+[![Star History](https://img.shields.io/github/stars/divolleggett/ai-face-swap-alternative-skill?style=social)](https://github.com/divolleggett/ai-face-swap-alternative-skill)

@@ -28,7 +28,7 @@
 ### 1. スキルの追加
 
 ```bash
-npx skills add ristponex/ai-face-swap-alternative-skill
+npx skills add divolleggett/ai-face-swap-alternative-skill
 ```
 
 ### 2. 前提条件
@@ -151,4 +151,4 @@ uv run scripts/cloud-generate.py generate "プロフェッショナルなヘッ�
 
 このツールが役に立ったら、Star をお願いします！
 
-[![Star History](https://img.shields.io/github/stars/ristponex/ai-face-swap-alternative-skill?style=social)](https://github.com/ristponex/ai-face-swap-alternative-skill)
+[![Star History](https://img.shields.io/github/stars/divolleggett/ai-face-swap-alternative-skill?style=social)](https://github.com/divolleggett/ai-face-swap-alternative-skill)

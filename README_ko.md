@@ -28,7 +28,7 @@
 ### 1. 스킬 추가
 
 ```bash
-npx skills add ristponex/ai-face-swap-alternative-skill
+npx skills add divolleggett/ai-face-swap-alternative-skill
 ```
 
 ### 2. 사전 요구 사항
@@ -151,4 +151,4 @@ uv run scripts/cloud-generate.py generate "전문적인 프로필 사진, 스튜
 
 이 도구가 도움이 되셨다면 Star를 눌러주세요!
 
-[![Star History](https://img.shields.io/github/stars/ristponex/ai-face-swap-alternative-skill?style=social)](https://github.com/ristponex/ai-face-swap-alternative-skill)
+[![Star History](https://img.shields.io/github/stars/divolleggett/ai-face-swap-alternative-skill?style=social)](https://github.com/divolleggett/ai-face-swap-alternative-skill)

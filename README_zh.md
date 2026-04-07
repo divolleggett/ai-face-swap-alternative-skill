@@ -28,7 +28,7 @@
 ### 1. 添加 Skill
 
 ```bash
-npx skills add ristponex/ai-face-swap-alternative-skill
+npx skills add divolleggett/ai-face-swap-alternative-skill
 ```
 
 ### 2. 前置条件
@@ -166,4 +166,4 @@ uv run scripts/cloud-generate.py generate "专业头像照，工作室灯光" \
 
 如果这个工具帮你省了钱，请给个 Star！
 
-[![Star History](https://img.shields.io/github/stars/ristponex/ai-face-swap-alternative-skill?style=social)](https://github.com/ristponex/ai-face-swap-alternative-skill)
+[![Star History](https://img.shields.io/github/stars/divolleggett/ai-face-swap-alternative-skill?style=social)](https://github.com/divolleggett/ai-face-swap-alternative-skill)
